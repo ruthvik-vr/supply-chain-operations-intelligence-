@@ -1,0 +1,2 @@
+total_records,unique_orders,unique_customers,total_sales,total_profit,average_profit_per_record,profit_margin_pct,late_deliveries,late_delivery_rate_pct,loss_making_records
+180519,65752,20652,36784735.01337984,3966902.974050357,21.974988638594038,10.78410099354382,98977,54.82913155955883,33784
